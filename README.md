@@ -1,10 +1,14 @@
+<p align="center">
+  <img src="logo.svg" alt="ELEXA Logo" width="300"/>
+</p>
+
 # Elexa
 
-High-precision power profiling framework for GPU accelerators
+High-precision power profiling framework for accelerators
 
 ## Overview
 
-Elexa is a Python framework for high-precision, real-time power measurement of GPU accelerators. It supports multiple monitoring devices with flexible sampling strategies for performance optimization and energy analysis.
+Elexa is a Python framework for high-precision, real-time power measurement of accelerators. It supports multiple monitoring devices with flexible sampling strategies for performance optimization and energy analysis.
 
 ## Features
 

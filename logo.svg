@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="600" viewBox="0 0 1800 600" role="img" aria-labelledby="title desc">
+  <title id="title">ELEXA Logo (Yellow Base with Black Bolt Pattern)</title>
+  <desc id="desc">Letters filled with solid yellow, inside filled with black lightning stroke pattern, black outline, transparent background.</desc>
+
+  <defs>
+    <clipPath id="clipLetters">
+      <path id="E1_vert_clip" d="M120,120 H190 V480 H120 Z"/>
+      <path id="E1_top_clip" d="M120,120 L380,100 L380,170 L120,190 Z"/>
+      <path id="E1_mid_clip" d="M120,265.0 H340 V335.0 H120 Z"/>
+      <path id="E1_bot_clip" d="M120,410 L380,390 L380,460 L120,480 Z"/>
+      <path id="L_vert_clip" d="M450,120 H520 V480 H450 Z"/>
+      <path id="L_bot_clip" d="M450,410 L670,390 L670,460 L450,480 Z"/>
+      <path id="E2_vert_clip" d="M740,120 H810 V480 H740 Z"/>
+      <path id="E2_top_clip" d="M740,120 L1000,100 L1000,170 L740,190 Z"/>
+      <path id="E2_mid_clip" d="M740,265.0 H960 V335.0 H740 Z"/>
+      <path id="E2_bot_clip" d="M740,410 L1000,390 L1000,460 L740,480 Z"/>
+      <path id="X_diag1_clip" d="M1042.000,141.000 L1098.000,99.000 L1368.000,459.000 L1312.000,501.000 Z"/>
+      <path id="X_diag2_clip" d="M1098.000,501.000 L1042.000,459.000 L1312.000,99.000 L1368.000,141.000 Z"/>
+      <path id="A_legL_clip" d="M1442.620,492.686 L1377.380,467.314 L1517.380,107.314 L1582.620,132.686 Z"/>
+      <path id="A_legR_clip" d="M1722.620,467.314 L1657.380,492.686 L1517.380,132.686 L1582.620,107.314 Z"/>
+      <path id="A_bar_clip" d="M1466.0,301.0 H1634.0 V371.0 H1466.0 Z"/>
+    </clipPath>
+
+    <pattern id="boltPatternBlack" patternUnits="userSpaceOnUse" width="64" height="64" patternTransform="rotate(-12)">
+      <g>
+        <path d="M10.80,8.00 L24.80,8.00 L17.80,22.00 L33.20,22.00 L16.40,38.80 L20.60,24.80 L5.20,24.80 Z" fill="none" stroke="#000000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M41.60,4.00 L49.60,4.00 L45.60,12.00 L54.40,12.00 L44.80,21.60 L47.20,13.60 L38.40,13.60 Z" fill="none" stroke="#000000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M3.60,38.00 L11.60,38.00 L7.60,46.00 L16.40,46.00 L6.80,55.60 L9.20,47.60 L0.40,47.60 Z" fill="none" stroke="#000000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </pattern>
+  </defs>
+
+  <!-- Yellow base fill -->
+  <g id="fills">
+    <path d="M120,120 H190 V480 H120 Z" fill="#FFD400"/>
+    <path d="M120,120 L380,100 L380,170 L120,190 Z" fill="#FFD400"/>
+    <path d="M120,265.0 H340 V335.0 H120 Z" fill="#FFD400"/>
+    <path d="M120,410 L380,390 L380,460 L120,480 Z" fill="#FFD400"/>
+    <path d="M450,120 H520 V480 H450 Z" fill="#FFD400"/>
+    <path d="M450,410 L670,390 L670,460 L450,480 Z" fill="#FFD400"/>
+    <path d="M740,120 H810 V480 H740 Z" fill="#FFD400"/>
+    <path d="M740,120 L1000,100 L1000,170 L740,190 Z" fill="#FFD400"/>
+    <path d="M740,265.0 H960 V335.0 H740 Z" fill="#FFD400"/>
+    <path d="M740,410 L1000,390 L1000,460 L740,480 Z" fill="#FFD400"/>
+    <path d="M1042.000,141.000 L1098.000,99.000 L1368.000,459.000 L1312.000,501.000 Z" fill="#FFD400"/>
+    <path d="M1098.000,501.000 L1042.000,459.000 L1312.000,99.000 L1368.000,141.000 Z" fill="#FFD400"/>
+    <path d="M1442.620,492.686 L1377.380,467.314 L1517.380,107.314 L1582.620,132.686 Z" fill="#FFD400"/>
+    <path d="M1722.620,467.314 L1657.380,492.686 L1517.380,132.686 L1582.620,107.314 Z" fill="#FFD400"/>
+    <path d="M1466.0,301.0 H1634.0 V371.0 H1466.0 Z" fill="#FFD400"/>
+  </g>
+
+  <!-- Black lightning pattern inside letters -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#boltPatternBlack)" clip-path="url(#clipLetters)"/>
+
+  <!-- Black outlines -->
+  <g id="strokes">
+    <path d="M120,120 H190 V480 H120 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M120,120 L380,100 L380,170 L120,190 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M120,265.0 H340 V335.0 H120 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M120,410 L380,390 L380,460 L120,480 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M450,120 H520 V480 H450 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M450,410 L670,390 L670,460 L450,480 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M740,120 H810 V480 H740 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M740,120 L1000,100 L1000,170 L740,190 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M740,265.0 H960 V335.0 H740 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M740,410 L1000,390 L1000,460 L740,480 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M1042.000,141.000 L1098.000,99.000 L1368.000,459.000 L1312.000,501.000 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M1098.000,501.000 L1042.000,459.000 L1312.000,99.000 L1368.000,141.000 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M1442.620,492.686 L1377.380,467.314 L1517.380,107.314 L1582.620,132.686 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M1722.620,467.314 L1657.380,492.686 L1517.380,132.686 L1582.620,107.314 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+    <path d="M1466.0,301.0 H1634.0 V371.0 H1466.0 Z" fill="none" stroke="#000000" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" style="paint-order: stroke fill markers"/>
+  </g>
+</svg>
