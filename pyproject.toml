@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elexa"
+version = "0.0.1"
+description = "High-precision power profiling for accelerators"
+authors = [{ name = "seokhun.jeon", email = "seokhun.jeon@keti.re.kr" }]
+license = { text = "MIT" }
+readme = "README.md"
+dependencies = [
+    "pyserial",
+    "numpy",
+
+]
+requires-python = ">=3.8"
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3.8",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Power measurement",
+    "Topic :: Software Development :: Testing"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/devcow85/elexa"
